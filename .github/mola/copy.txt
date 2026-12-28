@@ -1,0 +1,122 @@
+title|MOLA Mallorca – Wissen, was geöffnet hat.|MOLA Mallorca – Know what’s open.|MOLA Mallorca – Descubre qué está abierto.
+intro|Noch schnell einkaufen, eine Apotheke finden oder am Sonntag frühstücken gehen? MOLA zeigt dir, wann die Betriebe auf Mallorca öffnen.|Picking up groceries, looking for a pharmacy or planning Sunday brunch? Check opening hours across Mallorca before you set off.|¿Te falta algo para la cena, buscas una farmacia o quieres desayunar fuera el domingo? Consulta los horarios en Mallorca antes de salir.
+features|Funktionen|Features|Funciones
+lights|MOLA-Ampel|MOLA signals|Semáforo MOLA
+data|Datenqualität|Our sources|Fuentes
+business|Für Unternehmen|For businesses|Para empresas
+home|Zur App|Explore the app|Ver la app
+language|Sprache|Language|Idioma
+skip|Zum Inhalt|Skip to content|Saltar al contenido
+soon|Demnächst im App Store|Coming soon to the App Store|Próximamente en el App Store
+download|Im App Store laden|Download on the App Store|Descargar en el App Store
+explore|App entdecken|Explore MOLA|Descubre MOLA
+appalt|MOLA auf dem iPhone mit Ortssuche und Öffnungszeiten|MOLA on iPhone showing town search and opening hours|MOLA en el iPhone con búsqueda por localidad y horarios
+topic|Mallorca im Alltag|Everyday Mallorca|Tu día a día en Mallorca
+benefits|Ein Blick vor dem Losgehen.|A quick check before you go.|Un vistazo antes de salir.
+people|Ob du hier Urlaub machst, den Winter verbringst oder das ganze Jahr auf der Insel lebst – mit MOLA planst du deinen Tag rund um die Öffnungszeiten.|Whether you’re here for a holiday, spending the winter or living on the island year-round, plan your day around local opening hours.|Tanto si vienes de vacaciones como si pasas el invierno aquí o vives en la isla todo el año, organiza tu día según los horarios de cada lugar.
+find|In deinem Ort suchen|Search by town|Busca por localidad
+f1|Gib einen Namen ein oder wähle Region, Ort und Kategorie. So findest du zum Beispiel Cafés in Cala d’Or.|Enter a name or choose a region, town and category to find places like cafés in Cala d’Or.|Escribe un nombre o filtra por zona, localidad y categoría. Prueba, por ejemplo, con las cafeterías de Cala d’Or.
+time|Jetzt, heute oder später|Now, today or later|Ahora, hoy o más adelante
+f2|„Jetzt geöffnet“ prüft den aktuellen Zeitpunkt. „Heute geöffnet“ zeigt auch Betriebe, die erst später öffnen. Für deinen nächsten Ausflug wählst du ein Datum.|“Open now” checks the current time. “Open today” also includes places that open later. Choose a date to plan your next trip.|«Abierto ahora» tiene en cuenta la hora actual. «Abierto hoy» incluye también los comercios que abren más tarde. Elige una fecha para planificar tu próxima salida.
+pharm|Apotheken und Notdienst|Pharmacies on duty|Farmacias de guardia
+f3|Bei den Apotheken führt ein eigener Link zum offiziellen COFIB-Notdienstplan. Dort siehst du, welche Apotheke Dienst hat.|Use the link in the pharmacy section to check the official COFIB rota and see which pharmacy is on duty.|En la sección de farmacias encontrarás un enlace al calendario oficial del COFIB para consultar qué farmacia está de guardia.
+cats|Was suchst du auf Mallorca?|What are you looking for in Mallorca?|¿Qué buscas en Mallorca?
+c0|Supermarkt & Lebensmittel|Groceries|Supermercados y alimentación
+c1|Drogeriemarkt|Toiletries & beauty|Droguerías
+c2|Apotheke|Pharmacies|Farmacias
+c3|Gesundheit|Healthcare|Salud
+c4|Baumarkt & Garten|DIY & garden|Bricolaje y jardín
+c5|Restaurant|Restaurants|Restaurantes
+c6|Bar|Bars|Bares
+c7|Café|Cafés|Cafeterías
+signal|Die MOLA-Ampel|The MOLA signals|El semáforo de MOLA
+meaning|Was die Farben bedeuten|What the colours mean|Qué significan los colores
+s0|Geöffnet|Open|Abierto
+d0|Der Betrieb ist jetzt geöffnet. Bei einem zukünftigen Datum ist für diesen Tag mindestens ein Öffnungszeitraum hinterlegt.|Open right now. For another selected date, at least one opening period is listed.|Está abierto en este momento. Para otra fecha, hay al menos una franja de apertura registrada.
+s1|Öffnungszeiten|Opening hours|Horario
+d1|Die Zeiten dienen als Orientierung oder die Öffnung ist nicht bestätigt. Auch ein Suchtreffer kann gelb bleiben.|Hours are indicative or opening is unconfirmed. A place can still appear in filtered results with a yellow symbol.|El horario es orientativo o la apertura está sin confirmar. Un resultado puede aparecer en amarillo aunque cumpla el filtro.
+s2|Geschlossen|Closed|Cerrado
+d2|Jetzt außerhalb der Öffnungszeiten oder am gewählten anderen Tag ganztägig geschlossen.|Outside opening hours right now, or closed all day on another selected date.|Ahora está fuera de horario o permanece cerrado todo el día en la fecha elegida.
+s3|Keine Öffnungszeiten verfügbar|Hours unavailable|Horario no disponible
+d3|MOLA liegen für diesen Tag keine Zeiten vor. Der Betrieb kann trotzdem geöffnet sein.|There are no hours for this date. The business may still be open.|No hay datos para ese día. El establecimiento podría estar abierto.
+s4|Saisonpause|Seasonal closure|Cierre de temporada
+d4|Hellblau kennzeichnet eine Saisonpause. Bei einem bloßen Hinweis steht „Vermutlich Saisonpause“.|Light blue marks a seasonal closure. If it’s unconfirmed, MOLA says it may be closed for the season.|El azul claro indica un cierre de temporada. Si no está confirmado, MOLA indica que el cierre es probable.
+s5|Nach Vereinbarung|By appointment|Con cita previa
+d5|Bei Arztpraxen und Gesundheitszentren ohne feste Zeitangabe fragst du direkt nach einem Termin.|Contact the surgery or health centre directly if no fixed hours are listed.|Si el consultorio o centro de salud no tiene un horario indicado, contacta directamente para pedir cita.
+exception|An Feiertagen oder bei Sonderöffnungen können andere Zeiten gelten. MOLA berücksichtigt hinterlegte Ausnahmen für das gewählte Datum.|Public holidays and special openings can change the usual hours. MOLA accounts for recorded exceptions on your chosen date.|Los festivos y las aperturas especiales pueden alterar el horario habitual. MOLA tiene en cuenta las excepciones registradas para la fecha elegida.
+sources|Wie kommen die Zeiten in die App?|Where do the hours come from?|¿De dónde salen los horarios?
+compare|Wir gleichen regelmäßig verschiedene Quellen ab. Die offiziellen Websites der Betriebe haben Vorrang. Künstliche Intelligenz hilft uns, Zeitangaben zu erkennen und Unterschiede zu finden.|We regularly compare several sources, giving priority to official business websites. AI helps us identify opening hours and spot discrepancies.|Contrastamos varias fuentes periódicamente y damos prioridad a las webs oficiales de los establecimientos. La inteligencia artificial nos ayuda a identificar horarios y detectar discrepancias.
+correct|Andere Zeiten vor Ort?|Spotted a change?|¿Ha cambiado el horario?
+report|Als Gast oder Betreiber kannst du eine Änderung direkt im Betriebseintrag melden. Das MOLA-Team prüft die Meldung vor der Freigabe.|Visitors and business owners can report a change from the listing. The MOLA team reviews each suggestion before publishing it.|Tanto los clientes como los responsables del negocio pueden comunicar cambios desde la ficha. El equipo de MOLA revisa cada aviso antes de publicarlo.
+caution|Kurzfristige Änderungen sind möglich. Frag im Zweifel direkt beim Betrieb nach.|Hours can change at short notice. When in doubt, check directly with the business.|Puede haber cambios de última hora. En caso de duda, consulta directamente al establecimiento.
+pitch|Du führst ein Unternehmen auf Mallorca?|Run a business in Mallorca?|¿Tienes un negocio en Mallorca?
+partner|Werbepartner werden|Become an advertising partner|Anúnciate en MOLA
+discover|Werbemöglichkeiten entdecken|Explore advertising options|Descubre cómo anunciarte
+quote|Unverbindliches Angebot anfordern|Request a no-obligation quote|Pide un presupuesto sin compromiso
+bt|Ihr Unternehmen auf Mallorca.|Your business in Mallorca.|Tu negocio en Mallorca.
+bt2|Direkt dort sichtbar, wo Kunden suchen.|Get noticed where customers are looking.|Visible justo donde buscan tus clientes.
+bi|Erreichen Sie Urlauber, Residenten und Einheimische, während sie ein Restaurant, ein Geschäft oder einen Service auf Mallorca suchen.|Reach visitors, international residents and locals as they look for a restaurant, shop or service in Mallorca.|Llega a turistas, residentes extranjeros y vecinos de la isla cuando buscan un restaurante, una tienda o un servicio en Mallorca.
+advert|Werbung in MOLA|Advertise in MOLA|Publicidad en MOLA
+sample|Platzierungsbeispiel|Sample placement|Ejemplo de anuncio
+adalt|App-Design von CEDRUMO als Anzeige zwischen zwei Suchergebnissen|CEDRUMO app design ad between search results|Anuncio de diseño de apps de CEDRUMO entre los resultados
+formats|Werbeformate|Ad formats|Formatos
+why|Wenn der nächste Stopp noch offen ist|Reach people as they decide where to go|Cuando tus clientes deciden adónde ir
+whytext|Wer nach einem geöffneten Restaurant sucht, entscheidet oft erst dann, wo er essen geht. Eine Anzeige in der Ergebnisliste stellt Ihr Angebot genau in diesem Moment vor.|Someone checking restaurant hours may still be deciding where to eat. An ad in the results puts your offer in front of them at that moment.|Quien busca un restaurante abierto quizá aún no haya decidido dónde comer. Un anuncio entre los resultados presenta tu oferta en ese momento.
+langs|Deutsch, Englisch und Spanisch|German, English and Spanish|Alemán, inglés y español
+direct|Ein Ansprechpartner bei CEDRUMO|One direct contact at CEDRUMO|Contacto directo con CEDRUMO
+available|Technisch verfügbar|Supported in the app|Ya implementado
+planned|In Planung|Planned|En proyecto
+service|Gestaltungsservice|Design service|Servicio de diseño
+ready|Die Anzeigenplätze sind für bestehende Partner und Eigenwerbung eingerichtet. Neue kommerzielle Partnerschaften vereinbaren wir individuell. Geplante Formate können Sie bereits anfragen.|Existing partners and in-house promotions already have placements. We agree new commercial partnerships individually. You can also register interest in planned formats.|La app ya cuenta con espacios para colaboradores actuales y publicidad propia. Acordamos cada nueva colaboración comercial de forma individual. También puedes consultar los formatos previstos.
+a0|In-App-Banner|In-app banners|Banners en la app
+b0|Eine als Werbung gekennzeichnete Anzeige direkt unter dem ersten Treffer verlinkt auf Ihr Angebot.|A clearly labelled ad below the first result links directly to your offer.|Un anuncio identificado bajo el primer resultado enlaza directamente con tu oferta.
+a1|Regionale Werbung|Local advertising|Publicidad local
+b1|Wählen Sie gezielt Orte aus, etwa Cala d’Or und Santanyí.|Choose specific towns such as Cala d’Or and Santanyí.|Elige localidades concretas como Cala d’Or y Santanyí.
+a2|Passend zur Kategorie|Category targeting|Por categoría
+b2|Zum Beispiel ein Frühstücksangebot bei der Suche nach Cafés.|Show a breakfast offer when someone looks for a café.|Muestra tu oferta de desayunos cuando alguien busque una cafetería.
+a3|Premium-Partnerschaft|Premium partnership|Colaboración prémium
+b3|Kombinieren Sie mehrere Platzierungen für eine längerfristige Präsenz.|Combine placements for a longer campaign.|Combina varios espacios para tener presencia durante más tiempo.
+a4|Saisonkampagnen|Seasonal campaigns|Campañas de temporada
+b4|Planen Sie Ihre Werbung zur Saisoneröffnung oder für die ruhigeren Wintermonate.|Time your campaign for reopening or the quieter winter months.|Planifica una campaña para la reapertura o los meses más tranquilos del invierno.
+a5|Angebote und Veranstaltungen|Offers and events|Ofertas y eventos
+b5|Kündigen Sie ein besonderes Menü, eine Aktion oder einen Themenabend an.|Promote a special menu, a limited offer or an evening event.|Anuncia un menú especial, una promoción o una velada temática.
+a6|Individuelle Exklusivität|Exclusive partnerships|Colaboraciones exclusivas
+b6|Stimmen Sie Gebiet, Branche und Zeitraum persönlich mit uns ab.|Discuss a tailored agreement for your area, sector and dates.|Acuerda con nosotros la zona, el sector y el período de exclusividad.
+a7|Werbemotive von CEDRUMO|Creative design by CEDRUMO|Diseño a cargo de CEDRUMO
+b7|Wir gestalten Ihr Motiv mit Bild, Text und Handlungsaufforderung in den gewünschten Sprachen.|We design your ad with imagery, copy and a call to action in your chosen languages.|Creamos el anuncio con imágenes, texto y una llamada a la acción en los idiomas que elijas.
+partners|Partner und Eigenwerbung|Partners and in-house promotions|Colaboradores y publicidad propia
+design|App-Design von CEDRUMO|App design by CEDRUMO|Diseño de apps de CEDRUMO
+independent|Werbung hat keinen Einfluss auf die redaktionelle Prüfung der Öffnungszeiten oder die Farbe der MOLA-Ampel.|Advertising never influences our review of opening hours or the colour of the MOLA signal.|La publicidad no influye en la revisión de los horarios ni en el color del semáforo de MOLA.
+contact|Kontakt|Contact|Contacto
+company|Unternehmen|Business name|Empresa
+name|Ansprechpartner|Contact name|Persona de contacto
+town|Ort|Town|Localidad
+email|E-Mail-Adresse|Email address|Correo electrónico
+tel|Telefonnummer|Phone number|Teléfono
+format|Gewünschtes Werbeformat|Preferred ad format|Formato de publicidad
+message|Nachricht|Message|Mensaje
+advice|Ich wünsche eine Beratung|Help me choose|Quiero asesoramiento
+terms|Preise auf Anfrage. Erzählen Sie uns kurz, wen Sie wann und wo erreichen möchten. CEDRUMO erstellt Ihnen ein individuelles Angebot.|Prices are available on request. Tell us who you’d like to reach, where and when. CEDRUMO will prepare a personalised quote.|Precios a consultar. Cuéntanos a quién quieres llegar, dónde y cuándo. CEDRUMO te preparará un presupuesto a medida.
+privacy|Datenschutz|Privacy|Privacidad
+legal|Impressum|Legal notice|Aviso legal
+read|Ich habe die Datenschutzhinweise zur Bearbeitung meiner Anfrage gelesen.|I have read the privacy information about how my enquiry will be handled.|He leído la información de privacidad sobre el tratamiento de mi consulta.
+required|Mit * markierte Felder sind erforderlich.|Fields marked * are required.|Los campos con * son obligatorios.
+send|Anfrage senden|Send enquiry|Enviar consulta
+test|Vorschau · Formular prüfen|Preview · Check form|Vista previa · Comprobar formulario
+ok|Vielen Dank. Ihre Anfrage wurde zum Versand angenommen.|Thank you. Your enquiry has been accepted for delivery.|Gracias. Tu consulta se ha aceptado para su envío.
+checked|Formular geprüft. In der Vorschau wird keine Nachricht versendet.|Form checked. No message is sent in the preview.|Formulario comprobado. La vista previa no envía mensajes.
+error|Der Versand konnte nicht bestätigt werden. Bitte prüfen Sie Ihre Angaben oder schreiben Sie uns direkt per E-Mail.|We couldn’t confirm delivery. Check your details or email us directly.|No se ha podido confirmar el envío. Revisa los datos o escríbenos por correo.
+submitinfo|Wir verwenden Ihre Angaben zur Bearbeitung Ihrer Anfrage. Bitte keine sensiblen Daten eingeben.|We use your details to respond to your enquiry. Please leave out sensitive information.|Usamos tus datos para responder a la consulta. No incluyas información sensible.
+p1|Für diese Website ist die CEDRUMO Digital Ventures GmbH, Herderstraße 6, 83024 Rosenheim, Deutschland, verantwortlich. Bei Fragen zu deinen Daten erreichst du uns unter|The controller for this website is CEDRUMO Digital Ventures GmbH, Herderstraße 6, 83024 Rosenheim, Germany. For privacy enquiries, email|El responsable de esta web es CEDRUMO Digital Ventures GmbH, Herderstraße 6, 83024 Rosenheim, Alemania. Para consultas de privacidad, escribe a
+p2|Wir verarbeiten deine freiwillige Anfrage mit den angegebenen Kontakt- und Unternehmensdaten, dem gewünschten Format und der Nachricht. Pflichtangaben benötigen wir zur Zuordnung und Beantwortung über das Formular. Alternativ kannst du uns eine E-Mail schreiben. Deine Angaben werden nicht für Newsletter verwendet.|We process the contact and company details, ad preference and message you choose to provide. Required fields let us identify and answer your enquiry. You can also email us. We don’t use these details for newsletters.|Tratamos los datos de contacto y de empresa, el formato y el mensaje que facilites. Los campos obligatorios nos permiten identificar y contestar tu consulta. También puedes escribirnos por correo. No usamos estos datos para boletines.
+p3|Für vorvertragliche Anfragen in eigener Sache gilt Art. 6 Abs. 1 lit. b DSGVO. In anderen Fällen stützen wir uns auf unser berechtigtes Interesse, geschäftliche Anfragen zu beantworten (Art. 6 Abs. 1 lit. f DSGVO). Hosting und E-Mail-Dienstleister unterstützen uns bei der Übermittlung. Wir löschen die Korrespondenz nach Abschluss des Vorgangs, soweit keine gesetzlichen Aufbewahrungspflichten oder offenen Ansprüche bestehen.|For steps towards a contract with you, we rely on Article 6(1)(b) GDPR. Otherwise we rely on our legitimate interest in responding to business enquiries under Article 6(1)(f). Hosting and email providers help deliver messages. We delete correspondence once the matter is closed, subject to statutory retention and outstanding claims.|Para medidas precontractuales solicitadas en nombre propio aplicamos el art. 6.1.b del RGPD. En los demás casos nos basamos en el interés legítimo de atender consultas comerciales (art. 6.1.f). Intervienen proveedores de alojamiento y correo. Borramos la correspondencia al cerrar el asunto, salvo obligaciones legales de conservación o reclamaciones pendientes.
+p4|IONOS verarbeitet beim Abruf technische Verbindungsdaten wie die IP-Adresse für die sichere Auslieferung. Zum Schutz vor Formularmissbrauch verwenden wir kurzzeitig eine abgeleitete Kennung der IP-Adresse. Plausible erfasst ohne Cookies Seitenaufrufe, Herkunft, Sprachpfade und ausgewählte Aktionen. Formularinhalte übermitteln wir nicht an Plausible. Unser berechtigtes Interesse ist der sichere Betrieb und die Auswertung unseres Angebots (Art. 6 Abs. 1 lit. f DSGVO).|IONOS processes connection data such as IP addresses to serve pages securely. A short-lived identifier derived from the IP address helps prevent form abuse. Plausible measures page views, referrals, language paths and selected actions without cookies. It receives no form contents. We rely on our legitimate interest in running a secure site and understanding its use (Article 6(1)(f) GDPR).|IONOS trata datos de conexión como la IP para servir la web de forma segura. Para evitar abusos del formulario usamos temporalmente un identificador derivado de la IP. Plausible mide visitas, procedencia, rutas de idioma y acciones concretas sin cookies. No recibe el contenido del formulario. Nos basamos en el interés legítimo de proteger la web y analizar su uso (art. 6.1.f del RGPD).
+p5|Du kannst Auskunft, Berichtigung, Löschung, Einschränkung und, soweit anwendbar, Datenübertragbarkeit verlangen. Du kannst einer Verarbeitung aufgrund berechtigter Interessen aus Gründen deiner besonderen Situation widersprechen und dich bei einer Datenschutzaufsicht beschweren, etwa beim Bayerischen Landesamt für Datenschutzaufsicht.|You can request access, rectification, erasure, restriction and, where applicable, data portability. You can object to processing based on legitimate interests for reasons relating to your situation and complain to a supervisory authority, such as the Bavarian Data Protection Authority.|Puedes solicitar acceso, rectificación, supresión, limitación y, cuando proceda, portabilidad. Puedes oponerte al tratamiento basado en intereses legítimos por motivos relacionados con tu situación y reclamar ante una autoridad de protección de datos, como la autoridad bávara.
+qr|QR-Code öffnen|Open QR code|Abrir código QR
+qrapp|MOLA fürs iPhone|MOLA for iPhone|MOLA para iPhone
+qrpartner|Händlerbereich|Business page|Para empresas
+more|Mehr von CEDRUMO|More from CEDRUMO|Más de CEDRUMO
+demo|Beispielansicht der App. Die angezeigten Zeiten sind keine Live-Auskunft.|App preview. The hours shown are examples, not live updates.|Vista de ejemplo de la app. Los horarios no se actualizan en tiempo real.
+navigation|Menü|Menu|Menú
+qrnote|Der App-Code führt bis zum Start zur Produktseite.|Until launch, the app code opens the product page.|Hasta el lanzamiento, el código de la app abre la página del producto.
+show|Ansicht vergrößern|Enlarge preview|Ampliar vista

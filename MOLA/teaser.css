@@ -1,0 +1,6 @@
+.mola-teaser{background:#10141e;color:#f5eee4;border-block:1px solid #d5b67938;padding:28px 5%}
+.mola-teaser a{max-width:1080px;margin:auto;display:flex;align-items:center;gap:16px;text-decoration:none;color:inherit;font:15px/1.6 Inter,Arial,sans-serif}
+.mola-teaser img{width:44px;height:44px;border-radius:11px}
+.mola-teaser small{display:block;color:#dcc393;font-size:11px;text-transform:uppercase;letter-spacing:.13em}
+.mola-teaser b{margin-left:auto;font-size:22px;color:#dcc393}
+.mola-teaser a:hover strong{text-decoration:underline}
