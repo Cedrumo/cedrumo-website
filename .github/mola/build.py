@@ -138,9 +138,7 @@ def layout(page):
     links=''.join(f'<a data-event="{"partner" if anchor=="contact" else ""}" href="{business if biz else home}#{anchor}">{t[key]}</a>' for anchor,key in nav)
     logo=f'<a class="brand" href="{home}"><img width="44" height="44" src="/MOLA/media/mola.png" alt="">MOLA</a>'
     legal=['/de/impressum/','/en/legal/','/es/aviso-legal/'][idx]
-    if page=='privacy':
-        body='<section class="shell pad article"><h1>'+t['privacy']+'</h1><p>'+t['p1']+' <a href="mailto:info@cedrumo.com">info@cedrumo.com</a>.</p>'+''.join('<p>'+t['p'+str(i)]+'</p>' for i in range(2,6))+'</section>'
-    else: body=sales() if biz else product()
+    body=sales() if biz else product()
     qr=''.join(f'<a href="/MOLA/media/qr-{k}.svg" aria-label="{t["qr"]} · {t[label]}"><img loading="lazy" width="100" height="100" alt="" src="/MOLA/media/qr-{k}.svg">{t[label]}</a>' for k,label in [('app','qrapp'),('business','qrpartner')])
     return head(page,title,desc,l)+f"""<body><a class="skip" href="#main">{t['skip']}</a>
 <header><div class="shell top">{logo}<nav id="nav">{links}</nav>
@@ -154,7 +152,16 @@ pages=['','business','privacy']
 for idx,l in enumerate(languages):
     t={r[0]:escape(r[idx+1]) for r in rows}
     home,business,privacy=[path(l,p) for p in pages]
-    for page in pages:save(path(l,page),layout(page))
+    for page in pages:
+        if page=='privacy':
+            # Authored legal pages, maintained independently from marketing copy.
+            f=src/'privacy'/l/'index.html'
+            if not f.exists():raise FileNotFoundError(f)
+            if preview:
+                shutil.copytree(root/'assets/legal',base/'assets/legal',dirs_exist_ok=True)
+                save(path(l,page),f.read_text().rstrip())
+            continue
+        save(path(l,page),layout(page))
 for page in pages+['app']:
     dest='' if page=='app' else page
     labels=['Deutsch','English','Español']

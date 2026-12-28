@@ -1,0 +1,25 @@
+.info{background:#f6f7f6;color:#193743;margin:0;font:1rem/1.6 system-ui,sans-serif}
+.info *{box-sizing:border-box}
+.info :where(header,main,footer){max-width:49rem;margin:auto;padding:1.55rem 1.25rem}
+.info header{display:flex;align-items:center;justify-content:space-between;gap:.8rem;border-bottom:1px solid #bdcdcf;flex-wrap:wrap}
+.info header strong{letter-spacing:.11em}
+.info nav,.info footer,.legalnav{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem}
+.info a,.mola-law a{color:#00695e;text-decoration:underline;text-underline-offset:.2em}
+.info nav a[aria-current]{font-weight:bold;text-decoration:none;color:#193743}
+.info h1{font-size:clamp(2rem,6vw,3rem);margin:.35em 0;line-height:1.12}
+.info h2,.mola-law h2{font-size:clamp(1.23rem,3vw,1.52rem);line-height:1.25;margin:1.4em 0 .45em;letter-spacing:-.02em}
+.info p,.mola-law p{margin:0 0 .9rem}
+.info footer{border-top:1px solid #bdcdcf}
+.info form{background:white;border:1px solid #c4d2d3;border-radius:1rem;padding:clamp(1rem,4vw,2rem);margin-top:1.25rem}
+.info :where(label,output){display:block;font-weight:600}
+.info :where(input,textarea,button){border:1px solid #698187;border-radius:.5rem;padding:.7rem;font:inherit;width:100%;margin:.3rem 0 1rem}
+.info button{width:auto;padding:.65rem 1.25rem;border:none;background:#105b57;color:white;font-weight:600;cursor:pointer}
+.info button:disabled{opacity:.55}
+.legalnav{margin:1rem 0 1.7rem;padding:.9em 0;border-block:1px solid #82929a77}
+.legalnav a{font-weight:600;text-decoration:underline}
+.legalnav a,.mola-law a,.info a{overflow-wrap:anywhere}
+.mola-law :is(h2,h3),.prose :is(h2,h3),.info h2{scroll-margin-top:7rem}
+.mola-law h3,.prose h3.objection{font-size:1.12rem;line-height:1.45;margin:1.3rem 0 .35rem}
+.mola-law .objection,.prose .objection{padding:.8rem 1rem;border-left:4px solid #cb9647;background:#8b9b9f1a}
+.mola-law p,.mola-law li{line-height:1.65}
+.info a:focus-visible,.info button:focus-visible{outline:3px solid #ab6118;outline-offset:3px}
