@@ -127,7 +127,7 @@ def sales():
 <div class="scene cafe">{phone('ad',t['adalt'])}<span class="float">{svg(icons[5])}{t['sample']}</span></div></section>
 <section class="white"><div class="shell pad why"><h2>{t['why']}</h2><p>{t['whytext']}</p><strong>{globe} {t['langs']}</strong><strong>{svg(pin)} {t['direct']}</strong></div></section>
 <section id="formats" class="shell pad"><div class="eyebrow">{t['advert']}</div><h2>{t['formats']}</h2><p class="lead">{t['ready']}</p>
-<div class="ads">{ads}</div><p class="note">{t['independent']}</p></section>
+<div class="ads">{ads}</div><p class="note">{t['independent']}</p><div class="offer">{link('#contact',t['quote'],'button','partner')}</div></section>
 <section id="partners" class="ocean"><div class="shell pad"><h2>{t['partners']}</h2><div class="partners">{partners}</div></div></section>{form()}"""
 def layout(page):
     biz=page=='business'
@@ -170,4 +170,3 @@ if not preview:
         for l in languages:
             section+=f'  <url><loc>{url+path(l,page)}</loc>'+alt(page).replace('<link','<xhtml:link').replace('">','"/>')+'</url>\n'
     sitemap.write_text(old.replace('</urlset>',section+'  <!-- MOLA end -->\n</urlset>'))
-

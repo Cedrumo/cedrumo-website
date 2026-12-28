@@ -172,3 +172,4 @@ a.float{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;justify-items:c
 a.float span{grid-column:1/-1}
 @media(max-width:950px){a.float{left:0;padding:9px;font-size:12px;gap:4px}a.float svg{width:23px;height:23px}}
 @media(max-width:480px){.top summary svg:last-child{width:12px}.top summary{gap:1px}a.float{left:1%}}
+.offer{margin-top:30px;display:flex}.offer .button{max-width:100%}
