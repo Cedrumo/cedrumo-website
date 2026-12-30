@@ -60,6 +60,18 @@
   const $ = sel => root.querySelector(sel);
   const form = $('#mp-config'), fields = form.elements, preview = $('.mp-ad'), summary = $('.mp-summary');
   const [brand,start,category,place,copy,dest,photo] = ['brand','start','category','place','copy','dest','photo'].map(n=>fields.namedItem(n));
+  // Explicit action only. Never transfer contact details, media, payment or approval flags.
+  const localPreview=location.origin==='http://127.0.0.1:18332';
+  const base=(localPreview?'http://127.0.0.1:18334':'https://mola-mallorca.web.app')+'/monetization/portal/?lang='+lang;
+  const portal=document.createElement('button');
+  portal.type='submit';portal.className='button';
+  portal.textContent=tr('Im Testportal öffnen','Open in test portal','Abrir en el portal de prueba');
+  const account=document.createElement('a');
+  account.href=base;
+  account.textContent=tr('Zum Händlerkonto','Advertiser sign-in','Acceso de anunciantes');
+  if(localPreview || document.body.dataset.merchantPortal==='test'){
+    form.append(portal,account);
+  }
   const extra = $('.mp-extra');
   let plan='local', reader, lastDraft='', pending=null;
   start.min=start.value=today();
@@ -139,6 +151,10 @@
        u.pathname.includes('//') || /\.(local|internal|localhost)$/.test(u.hostname) || u.href.length>240 || blocked(u.href))dest.setCustomValidity(urlHelp);
     if(!form.reportValidity())return;
     a.url=u.href;
+    if(e.submitter===portal){
+      location.assign(base+'#draft='+encodeURIComponent(JSON.stringify(a)));
+      return;
+    }
     const c=contact.elements;
     const text=['MOLA '+packages[plan][0]+' · '+money(price)+' · '+duration(packages[plan][2]),
       a.from+' – '+a.through, a.category==='*'?allTowns:a.towns.join(', ')+' · '+labels[a.category],
